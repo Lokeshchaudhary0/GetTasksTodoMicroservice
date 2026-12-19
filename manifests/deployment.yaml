@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: todo-get-task-api
-        image: containerregistryloukesh.azurecr.io/todo-get-tasks-api:v1
+        image: containerregistryloukesh.azurecr.io/todo-get-tasks-api:8a9a17e7532b455b21de570b8396f6b030d00dd3
         ports:
         - containerPort: 8000
         env:
